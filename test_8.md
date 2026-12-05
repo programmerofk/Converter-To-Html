@@ -1,0 +1,2 @@
+- Item with **bold**
+- Item with _italic_ and `code`
