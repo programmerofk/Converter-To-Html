@@ -8,8 +8,8 @@ The goal of this project was to demonstrate practical experience in string manip
 
 ## 🔗 Project Links
 
-- **Video Demonstration:** [Insert Google Drive Video Link Here] _(To be added)_
-- **Presentation (Slides):** [Insert Google Drive Slides Link Here]
+- **Video Demonstration:** [Video Link Here](https://rutube.ru/video/private/a940ffb3f312279702b02324f17ab7b9/?p=VSa-9DxnMqc9El0lgMb73Q)
+- **Presentation (Slides):** [Slides Link Here](https://docs.google.com/presentation/d/1viSDPp1S2VZ1cD_9QZuXGq5fEY4miAzxvnCEnBs-INI/edit?slide=id.p8#slide=id.p8)
 
 ## ✨ Key Features
 
